@@ -124,7 +124,7 @@
         document.getElementById('emptyNotice').classList.remove('hidden');
     }
 
-    // add organization committee members
+    // add organization committee members (name links to the person's website when a url is set in data.js)
     for (var i = 0; i < listOfOrganizers.length; i++) {
         var div = document.createElement('div');
         div.className = "bg-white/90 rounded-md";
@@ -134,7 +134,17 @@
         div.appendChild(img);
         var h1 = document.createElement('h1');
         h1.className = "text-xl  text-blue text-center font-rubik p-1 m-1 pb-0";
-        h1.appendChild(document.createTextNode(listOfOrganizers[i].name));
+        if (listOfOrganizers[i].url) {
+            var a = document.createElement('a');
+            a.href = listOfOrganizers[i].url;
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            a.className = "hover:text-rldarkblue-500";
+            a.appendChild(document.createTextNode(listOfOrganizers[i].name));
+            h1.appendChild(a);
+        } else {
+            h1.appendChild(document.createTextNode(listOfOrganizers[i].name));
+        }
         div.appendChild(h1);
         var p = document.createElement('p');
         p.className = "text-xl  font-roboto text-center text-pretty  mt-0 p-0 m-1 mb-8";

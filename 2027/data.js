@@ -98,25 +98,33 @@ let homeSearchEngineDescription = "Reinforcement Learning Conference."
 
 /// Organizers ///
 
+// url (optional): personal website. When filled in, the name on the Organizers page becomes a link.
 class Organizer {
-    constructor(name, role, image) {
+    constructor(name, role, image, url) {
         this.name = name;
         this.role = role;
         this.image = image;
+        this.url = url || "";
     }
 }
 
 // RLC 2027 organizers. Photos live in data/organizers/ as firstname-lastname.ext
-listOfOrganizers = [new Organizer("Josiah Hanna", "General Chair", "data/organizers/josiah-hanna.webp"),
-    new Organizer("Nan Jiang", "Program Chair", "data/organizers/nan-jiang.jpg"),
-    new Organizer("Claire Vernade", "Program Chair", "data/organizers/claire-vernade.jpeg"),
-    new Organizer("Pablo Samuel Castro", "Program Chair", "data/organizers/pablo-castro.png"),
-    new Organizer("Claas Voelcker", "Inclusion Chair", "data/organizers/claas-voelcker.jpg"),
-    new Organizer("Brad Knox", "Sponsorship Chair", "data/organizers/brad-knox.png"),
-    new Organizer("Serena Booth", "Local Chair (Providence)", "data/organizers/serena-booth.jpg"),
-    new Organizer("George Konidaris", "Local Chair (Providence)", "data/organizers/george-konidaris.jpg"),
-    new Organizer("Michael Littman", "Local Chair (Providence)", "data/organizers/michael-littman.jpeg"),
-    new Organizer("Eura Nofshin", "Website Chair", "data/organizers/eura-nofshin.jpg")
+// Fill in each person's website as the 4th value, e.g. "https://example.edu/~name". Leave "" for no link.
+listOfOrganizers = [new Organizer("Josiah Hanna", "General Chair", "data/organizers/josiah-hanna.webp", ""),
+    new Organizer("Nan Jiang", "Program Chair", "data/organizers/nan-jiang.jpg", ""),
+    new Organizer("Claire Vernade", "Program Chair", "data/organizers/claire-vernade.jpeg", "https://www.cvernade.com/"),
+    new Organizer("Pablo Samuel Castro", "Program Chair", "data/organizers/pablo-castro.png", "https://psc-g.github.io/"),
+    new Organizer("Claas Voelcker", "Inclusion Chair", "data/organizers/claas-voelcker.jpg", ""),
+    new Organizer("Brad Knox", "Sponsorship Chair", "data/organizers/brad-knox.png", ""),
+    new Organizer("Daniel Brown", "Sponsorship Chair", "data/organizers/dan-brown.jpeg", "https://users.cs.utah.edu/~dsbrown/"),
+    new Organizer("Shangtong Zhang", "Workshop Chair", "data/organizers/shangtong-zhang.jpeg", "https://shangtongzhang.github.io/"),
+    new Organizer("Taylor Killian", "Workshop Chair", "data/organizers/taylor-killian.jpeg", "https://twkillian.github.io"),
+    new Organizer("Ciara Pike-Burke", "Workshop Chair", "data/organizers/ciara-pike-burke.jpg", ""),
+    new Organizer("Aadirupa Saha", "Communications Chair", "data/organizers/aadirupa-saha.webp", "https://aadirupa.github.io/"),
+    new Organizer("Serena Booth", "Local Chair (Providence)", "data/organizers/serena-booth.jpg", "https://slbooth.com/"),
+    new Organizer("George Konidaris", "Local Chair (Providence)", "data/organizers/george-konidaris.jpg", "https://cs.brown.edu/people/gdk/"),
+    new Organizer("Michael Littman", "Local Chair (Providence)", "data/organizers/michael-littman.jpeg", ""),
+    new Organizer("Eura Nofshin", "Website Chair", "data/organizers/eura-nofshin.jpg", "https://euranofshin.github.io/")
 ]
 
 
