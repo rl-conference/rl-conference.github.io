@@ -124,6 +124,7 @@ listOfOrganizers = [new Organizer("Josiah Hanna", "General Chair", "data/organiz
     new Organizer("Serena Booth", "Local Chair (Providence)", "data/organizers/serena-booth.jpg", "https://slbooth.com/"),
     new Organizer("George Konidaris", "Local Chair (Providence)", "data/organizers/george-konidaris.jpg", "https://cs.brown.edu/people/gdk/"),
     new Organizer("Michael Littman", "Local Chair (Providence)", "data/organizers/michael-littman.jpeg", ""),
+    new Organizer("Melih Kandemir", "EWRL General Chair and Local Chair (Nyborg)", "data/organizers/melih_kandemir.png", ""),
     new Organizer("Eura Nofshin", "Website Chair", "data/organizers/eura-nofshin.jpg", "https://euranofshin.github.io/")
 ]
 
